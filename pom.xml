@@ -8,10 +8,17 @@
 		<version>3.5.5</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+<<<<<<< HEAD
 	<groupId>br.com.carstore</groupId>
 	<artifactId>carstore</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>carstore</name>
+=======
+	<groupId>com.example</groupId>
+	<artifactId>demo</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>demo</name>
+>>>>>>> cb8fd0ac6f925e80edc870503eac4b6fe9f5eea8
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -30,6 +37,7 @@
 		<java.version>17</java.version>
 	</properties>
 	<dependencies>
+<<<<<<< HEAD
 
 		<dependency>
 			<groupId>com.h2database</groupId>
@@ -47,6 +55,8 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-actuator</artifactId>
 		</dependency>
+=======
+>>>>>>> cb8fd0ac6f925e80edc870503eac4b6fe9f5eea8
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-web</artifactId>
@@ -57,7 +67,10 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
+<<<<<<< HEAD
 
+=======
+>>>>>>> cb8fd0ac6f925e80edc870503eac4b6fe9f5eea8
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-thymeleaf</artifactId>
@@ -67,6 +80,7 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-validation</artifactId>
 		</dependency>
+<<<<<<< HEAD
 
 		<dependency>
 			<groupId>org.webjars</groupId>
@@ -80,6 +94,8 @@
 			<version>3.7.1</version>
 		</dependency>
 
+=======
+>>>>>>> cb8fd0ac6f925e80edc870503eac4b6fe9f5eea8
 	</dependencies>
 
 	<build>
